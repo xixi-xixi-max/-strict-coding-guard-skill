@@ -52,16 +52,3 @@ git branch -M main
 git remote add origin <你的仓库地址>
 git push -u origin main
 ```
-
-## 演示建议
-
-你可以给老师展示一个需求，例如：
-
-- “帮我设计一个用户注册接口，并新增用户表字段”
-
-然后说明这个 skill 会先：
-
-- 审核需求是否完整
-- 质疑字段是否合理
-- 确认接口风格是否和项目一致
-- 最后提醒把新接口和新字段写入 `api_db_registry.md`
