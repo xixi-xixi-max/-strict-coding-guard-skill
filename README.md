@@ -36,19 +36,3 @@ skills/
 2. 它先做需求审查与方案确认。
 3. 它会对不合理设计提出质疑。
 4. 它会强制要求接口和数据库字段留痕登记。
-
-## 上传到 GitHub 的基本步骤
-
-```bash
-git init
-git add README.md skills/strict-coding-guard/SKILL.md skills/strict-coding-guard/examples.md skills/strict-coding-guard/api_db_registry.md
-git commit -m "Add strict coding guard skill"
-```
-
-然后在 GitHub 新建仓库后执行：
-
-```bash
-git branch -M main
-git remote add origin <你的仓库地址>
-git push -u origin main
-```
